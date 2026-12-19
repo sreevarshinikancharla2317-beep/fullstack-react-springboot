@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,6 +8,25 @@
     <link rel="stylesheet" href="./css/index.css">
 </head>
 <body>
-    
+    <div id="root"></div>
+
+    <script>
+        const randomNumber = Math.floor(Math.random() * 100) + 1;
+
+        const numberElement = document.createElement("h1");
+        numberElement.innerHTML = `Generated Number: ${randomNumber}`;
+
+        const resultElement = document.createElement("h2");
+
+        if (randomNumber % 2 == 0) {
+            resultElement.innerHTML = "The number is even!";
+        } else {
+            resultElement.innerHTML = "The number is odd!";
+        }
+
+        const root = document.getElementById("root");
+        root.appendChild(numberElement);
+        root.appendChild(resultElement);
+    </script>
 </body>
 </html>
